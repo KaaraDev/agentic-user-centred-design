@@ -252,5 +252,34 @@ data/              Stammdaten, Regelwerk, Vorlagen, vorbefüllte Historie
 ## Betrieb auf einem Server
 
 Der Bot holt Nachrichten per Long Polling. Er braucht deshalb keine Portfreigabe und keine eigene Domain,
-nur ausgehendes HTTPS zu Telegram und zum Sprachmodell. Es darf nur **eine** Instanz pro Bot-Token laufen.
-Das Deployment kommt später.
+nur ausgehendes HTTPS zu Telegram und zum Sprachmodell. Es darf nur **eine** Instanz pro Bot-Token laufen:
+Läuft er auf dem Server, nicht gleichzeitig lokal starten.
+
+**Deployment (CI/CD):** Jeder Push auf `main` startet [.github/workflows/deploy.yml](.github/workflows/deploy.yml).
+
+1. *check*: Python 3.14 installieren, Abhängigkeiten, `compileall`, `python -m agent --check`.
+2. *deploy*: per SSH als Nutzer `ahai` auf den Server. Der Schlüssel darf dort nur
+   [deploy/deploy.sh](deploy/deploy.sh) ausführen: Code auf `origin/main` setzen, Abhängigkeiten
+   installieren, Dienst neu starten und prüfen, ob er läuft.
+
+| Auf dem Server | |
+|---|---|
+| `/opt/ahai-agent/app` | Checkout des Repos, darin `.env` (nur dort, Rechte 600), `var/` und `logs/` – bleiben bei jedem Deployment erhalten |
+| `/opt/ahai-agent/venv` | Python-Umgebung |
+| `ahai-agent.service` | systemd-Dienst ([deploy/ahai-agent.service](deploy/ahai-agent.service)), darf nur `var/` und `logs/` schreiben, max. 300 MB RAM |
+
+GitHub-Secrets: `DEPLOY_SSH_KEY` (privater Deploy-Schlüssel), `DEPLOY_KNOWN_HOSTS` (Host-Schlüssel des
+Servers), `DEPLOY_HOST`. Die einmalige Einrichtung steht in [deploy/setup-server.sh](deploy/setup-server.sh).
+Ändert sich `deploy.sh` oder die Unit, muss das Setup-Skript erneut laufen (die laufenden Kopien liegen
+außerhalb des Checkouts).
+
+Auf dem Server (als root):
+
+```bash
+nano /opt/ahai-agent/app/.env          # Token, API-Schlüssel, Organisator-IDs
+systemctl restart ahai-agent
+journalctl -u ahai-agent -f            # Log
+```
+
+Die Demo-Uhr (`NOW`, `/zeit`) wird in `var/settings.json` gespeichert und läuft über Neustarts und
+Deployments weiter; `/reset` startet sie wieder bei `NOW`.

@@ -1,0 +1,28 @@
+# systemd unit for the Telegram bot. Installed by deploy/setup-server.sh as
+# /etc/systemd/system/ahai-agent.service
+[Unit]
+Description=Assistenz-Agent (Telegram-Bot, Gruppe 2)
+After=network-online.target
+Wants=network-online.target
+# a bot that keeps failing (e.g. a wrong token) stops after 5 tries in 10 minutes
+StartLimitIntervalSec=600
+StartLimitBurst=5
+
+[Service]
+User=ahai
+Group=ahai
+WorkingDirectory=/opt/ahai-agent/app
+ExecStart=/opt/ahai-agent/venv/bin/python -m agent
+Restart=on-failure
+RestartSec=30
+Environment=PYTHONUNBUFFERED=1
+MemoryMax=300M
+# the bot may only write its own data and logs
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/opt/ahai-agent/app/var /opt/ahai-agent/app/logs
+
+[Install]
+WantedBy=multi-user.target

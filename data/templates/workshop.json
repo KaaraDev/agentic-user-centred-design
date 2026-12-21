@@ -1,0 +1,23 @@
+{
+ "type": "workshop",
+ "name": "Workshop",
+ "version": 3,
+ "default_start": "09:00",
+ "default_end": "16:00",
+ "default_guests": 20,
+ "needs_room": true,
+ "feeds_from": "infoabend",
+ "steps": [
+  {"id": "raum", "title": "Raum buchen", "due": "sofort", "skill": null, "resource": "room"},
+  {"id": "catering", "title": "Catering bestellen", "due": "-5d", "skill": "catering", "size": "klein"},
+  {"id": "aufbau", "title": "Technik aufbauen", "due": "start-60m", "duration": 60, "skill": "technik", "resource": "beamer", "depends_on": ["raum"]},
+  {"id": "empfang", "title": "Gäste empfangen", "due": "start-15m", "duration": 30, "skill": "empfang", "size": "klein"},
+  {"id": "moderation", "title": "Moderation", "due": "start", "duration": "event", "skill": "moderation", "size": "gross"},
+  {"id": "aufraeumen", "title": "Raum aufräumen und abschließen", "due": "end", "duration": 45, "skill": "abbau", "needs_key": true, "depends_on": ["raum"]}
+ ],
+ "changelog": [
+  {"version": 1, "date": "2025-09-15", "note": "Erste Vorlage"},
+  {"version": 2, "date": "2026-02-10", "note": "Abschließen nur durch Schlüsselträger"},
+  {"version": 3, "date": "2026-05-12", "note": "Schritt „Gäste empfangen“ ergänzt"}
+ ]
+}

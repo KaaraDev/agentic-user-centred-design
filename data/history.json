@@ -1,0 +1,1572 @@
+{
+ "events": [
+  {
+   "id": "e01",
+   "type": "workshop",
+   "title": "Workshop Vereinsarbeit",
+   "date": "2026-03-13",
+   "start": "09:00",
+   "end": "16:00",
+   "registrations": 25,
+   "status": "done",
+   "template": "workshop",
+   "template_version": 2,
+   "room": "raum-2-14",
+   "materials": [
+    "beamer-1"
+   ],
+   "tasks": [
+    {
+     "no": 1,
+     "step": "raum",
+     "title": "Raum buchen",
+     "skill": null,
+     "kind": "sofort",
+     "due": "2026-02-20",
+     "person": null,
+     "responses": [],
+     "resource": "raum-2-14",
+     "outcome": "done"
+    },
+    {
+     "no": 2,
+     "step": "catering",
+     "title": "Catering bestellen",
+     "skill": "catering",
+     "kind": "frist",
+     "due": "2026-03-08",
+     "person": "sara",
+     "responses": [
+      {
+       "person": "sara",
+       "response": "accepted"
+      }
+     ],
+     "size": "klein",
+     "outcome": "late",
+     "late_by_days": 2
+    },
+    {
+     "no": 3,
+     "step": "aufbau",
+     "title": "Technik aufbauen",
+     "skill": "technik",
+     "kind": "vorort",
+     "due": "2026-03-13T08:00",
+     "until": "2026-03-13T09:00",
+     "person": "jonas",
+     "responses": [
+      {
+       "person": "jonas",
+       "response": "accepted"
+      }
+     ],
+     "resource": "beamer-1",
+     "duration": 60,
+     "outcome": "done",
+     "duration_actual": 60
+    },
+    {
+     "no": 4,
+     "step": "empfang",
+     "title": "Gäste empfangen",
+     "skill": "empfang",
+     "kind": "vorort",
+     "due": "2026-03-13T08:45",
+     "until": "2026-03-13T09:15",
+     "person": "mia",
+     "responses": [
+      {
+       "person": "tom",
+       "response": "declined"
+      },
+      {
+       "person": "mia",
+       "response": "accepted"
+      }
+     ],
+     "size": "klein",
+     "duration": 30,
+     "outcome": "done"
+    },
+    {
+     "no": 5,
+     "step": "moderation",
+     "title": "Moderation",
+     "skill": "moderation",
+     "kind": "vorort",
+     "due": "2026-03-13T09:00",
+     "until": "2026-03-13T16:00",
+     "person": "lena",
+     "responses": [
+      {
+       "person": "lena",
+       "response": "accepted"
+      }
+     ],
+     "size": "gross",
+     "outcome": "done"
+    },
+    {
+     "no": 6,
+     "step": "aufraeumen",
+     "title": "Raum aufräumen und abschließen",
+     "skill": "abbau",
+     "kind": "vorort",
+     "due": "2026-03-13T16:00",
+     "until": "2026-03-13T16:45",
+     "person": "ben",
+     "responses": [
+      {
+       "person": "ben",
+       "response": "accepted"
+      }
+     ],
+     "needs_key": true,
+     "duration": 45,
+     "outcome": "done"
+    }
+   ],
+   "created": "2026-02-20",
+   "committed_by": "lena",
+   "debrief": {
+    "date": "2026-03-14",
+    "actual_guests": 18,
+    "added_steps": [],
+    "missing_items": [],
+    "notes": "Catering kam erst gegen 12:30, die Mittagspause musste verschoben werden."
+   }
+  },
+  {
+   "id": "e02",
+   "type": "infoabend",
+   "title": "Infoabend Ehrenamt im Frühjahr",
+   "date": "2026-04-17",
+   "start": "19:00",
+   "end": "21:00",
+   "registrations": 20,
+   "status": "done",
+   "template": "infoabend",
+   "template_version": 2,
+   "room": "raum-2-14",
+   "materials": [
+    "beamer-1"
+   ],
+   "tasks": [
+    {
+     "no": 1,
+     "step": "raum",
+     "title": "Raum buchen",
+     "skill": null,
+     "kind": "sofort",
+     "due": "2026-03-30",
+     "person": null,
+     "responses": [],
+     "resource": "raum-2-14",
+     "outcome": "done"
+    },
+    {
+     "no": 2,
+     "step": "einladung",
+     "title": "Einladung verschicken",
+     "skill": "organisation",
+     "kind": "frist",
+     "due": "2026-04-03",
+     "person": "lena",
+     "responses": [
+      {
+       "person": "lena",
+       "response": "accepted"
+      }
+     ],
+     "size": "klein",
+     "outcome": "done"
+    },
+    {
+     "no": 3,
+     "step": "aufbau",
+     "title": "Technik aufbauen",
+     "skill": "technik",
+     "kind": "vorort",
+     "due": "2026-04-17T18:30",
+     "until": "2026-04-17T19:00",
+     "person": "ali",
+     "responses": [
+      {
+       "person": "ali",
+       "response": "accepted"
+      }
+     ],
+     "resource": "beamer-1",
+     "duration": 30,
+     "outcome": "done"
+    },
+    {
+     "no": 4,
+     "step": "getraenke",
+     "title": "Getränke bereitstellen",
+     "skill": "catering",
+     "kind": "vorort",
+     "due": "2026-04-17T18:30",
+     "until": "2026-04-17T19:00",
+     "person": "sara",
+     "responses": [
+      {
+       "person": "sara",
+       "response": "accepted"
+      }
+     ],
+     "size": "klein",
+     "duration": 30,
+     "outcome": "done"
+    },
+    {
+     "no": 5,
+     "step": "moderation",
+     "title": "Vortrag und Moderation",
+     "skill": "moderation",
+     "kind": "vorort",
+     "due": "2026-04-17T19:00",
+     "until": "2026-04-17T21:00",
+     "person": "lena",
+     "responses": [
+      {
+       "person": "lena",
+       "response": "accepted"
+      }
+     ],
+     "size": "gross",
+     "outcome": "done"
+    },
+    {
+     "no": 6,
+     "step": "protokoll",
+     "title": "Protokoll und Anmeldeliste",
+     "skill": "protokoll",
+     "kind": "vorort",
+     "due": "2026-04-17T19:00",
+     "until": "2026-04-17T21:00",
+     "person": "mia",
+     "responses": [
+      {
+       "person": "mia",
+       "response": "accepted"
+      }
+     ],
+     "outcome": "done"
+    },
+    {
+     "no": 7,
+     "step": "aufraeumen",
+     "title": "Aufräumen und abschließen",
+     "skill": "abbau",
+     "kind": "vorort",
+     "due": "2026-04-17T21:00",
+     "until": "2026-04-17T21:30",
+     "person": "sara",
+     "responses": [
+      {
+       "person": "sara",
+       "response": "accepted"
+      }
+     ],
+     "needs_key": true,
+     "duration": 30,
+     "outcome": "done"
+    }
+   ],
+   "created": "2026-03-30",
+   "committed_by": "lena",
+   "debrief": {
+    "date": "2026-04-18",
+    "actual_guests": 13,
+    "added_steps": [],
+    "missing_items": [],
+    "notes": ""
+   }
+  },
+  {
+   "id": "e03",
+   "type": "fest",
+   "title": "Jubiläumsfeier 30 Jahre",
+   "date": "2026-04-18",
+   "start": "15:00",
+   "end": "22:00",
+   "registrations": null,
+   "status": "done",
+   "template": "fest",
+   "template_version": 3,
+   "room": "garten",
+   "materials": [
+    "pavillon",
+    "mikro"
+   ],
+   "tasks": [
+    {
+     "no": 1,
+     "step": "genehmigung",
+     "title": "Ort reservieren",
+     "skill": null,
+     "kind": "sofort",
+     "due": "2026-03-25",
+     "person": null,
+     "responses": [],
+     "resource": "garten",
+     "outcome": "done"
+    },
+    {
+     "no": 2,
+     "step": "catering",
+     "title": "Catering bestellen",
+     "skill": "catering",
+     "kind": "frist",
+     "due": "2026-04-11",
+     "person": "eva",
+     "responses": [
+      {
+       "person": "eva",
+       "response": "accepted"
+      }
+     ],
+     "size": "klein",
+     "outcome": "done"
+    },
+    {
+     "no": 3,
+     "step": "aufbau",
+     "title": "Aufbau (Pavillons, Tische)",
+     "skill": "aufbau",
+     "kind": "vorort",
+     "due": "2026-04-18T13:00",
+     "until": "2026-04-18T15:00",
+     "person": "tom",
+     "responses": [
+      {
+       "person": "tom",
+       "response": "accepted"
+      }
+     ],
+     "resource": "pavillon",
+     "duration": 120,
+     "outcome": "done"
+    },
+    {
+     "no": 4,
+     "step": "deko",
+     "title": "Dekoration",
+     "skill": "deko",
+     "kind": "vorort",
+     "due": "2026-04-18T13:30",
+     "until": "2026-04-18T14:30",
+     "person": "mia",
+     "responses": [
+      {
+       "person": "mia",
+       "response": "accepted"
+      }
+     ],
+     "size": "klein",
+     "duration": 60,
+     "outcome": "done"
+    },
+    {
+     "no": 5,
+     "step": "technik",
+     "title": "Musik und Mikrofon",
+     "skill": "technik",
+     "kind": "vorort",
+     "due": "2026-04-18T14:00",
+     "until": "2026-04-18T15:00",
+     "person": "jonas",
+     "responses": [
+      {
+       "person": "jonas",
+       "response": "accepted"
+      }
+     ],
+     "resource": "mikro",
+     "duration": 60,
+     "outcome": "done"
+    },
+    {
+     "no": 6,
+     "step": "kasse",
+     "title": "Kasse",
+     "skill": "kasse",
+     "kind": "vorort",
+     "due": "2026-04-18T15:00",
+     "until": "2026-04-18T22:00",
+     "person": "tom",
+     "responses": [
+      {
+       "person": "tom",
+       "response": "accepted"
+      }
+     ],
+     "size": "gross",
+     "outcome": "done"
+    },
+    {
+     "no": 7,
+     "step": "abbau",
+     "title": "Abbau und abschließen",
+     "skill": "abbau",
+     "kind": "vorort",
+     "due": "2026-04-18T22:00",
+     "until": "2026-04-18T23:30",
+     "person": "ben",
+     "responses": [
+      {
+       "person": "ali",
+       "response": "declined"
+      },
+      {
+       "person": "ben",
+       "response": "accepted"
+      }
+     ],
+     "needs_key": true,
+     "duration": 90,
+     "outcome": "done"
+    }
+   ],
+   "created": "2026-03-25",
+   "committed_by": "lena",
+   "debrief": {
+    "date": "2026-04-19",
+    "actual_guests": 140,
+    "added_steps": [],
+    "missing_items": [],
+    "notes": "Schöne Feier, Abbau bis kurz vor Mitternacht."
+   }
+  },
+  {
+   "id": "e04",
+   "type": "workshop",
+   "title": "Workshop Social Media",
+   "date": "2026-05-08",
+   "start": "09:00",
+   "end": "16:00",
+   "registrations": 28,
+   "status": "done",
+   "template": "workshop",
+   "template_version": 3,
+   "room": "raum-2-14",
+   "materials": [
+    "beamer-1"
+   ],
+   "tasks": [
+    {
+     "no": 1,
+     "step": "raum",
+     "title": "Raum buchen",
+     "skill": null,
+     "kind": "sofort",
+     "due": "2026-04-20",
+     "person": null,
+     "responses": [],
+     "resource": "raum-2-14",
+     "outcome": "done"
+    },
+    {
+     "no": 2,
+     "step": "catering",
+     "title": "Catering bestellen",
+     "skill": "catering",
+     "kind": "frist",
+     "due": "2026-05-03",
+     "person": "sara",
+     "responses": [
+      {
+       "person": "sara",
+       "response": "accepted"
+      }
+     ],
+     "size": "klein",
+     "outcome": "done"
+    },
+    {
+     "no": 3,
+     "step": "aufbau",
+     "title": "Technik aufbauen",
+     "skill": "technik",
+     "kind": "vorort",
+     "due": "2026-05-08T08:00",
+     "until": "2026-05-08T09:00",
+     "person": "ben",
+     "responses": [
+      {
+       "person": "jonas",
+       "response": "declined"
+      },
+      {
+       "person": "ben",
+       "response": "accepted"
+      }
+     ],
+     "resource": "beamer-1",
+     "duration": 60,
+     "outcome": "done",
+     "duration_actual": 85
+    },
+    {
+     "no": 4,
+     "step": "empfang",
+     "title": "Gäste empfangen",
+     "skill": "empfang",
+     "kind": "vorort",
+     "due": "2026-05-08T08:45",
+     "until": "2026-05-08T09:15",
+     "person": "mia",
+     "responses": [
+      {
+       "person": "mia",
+       "response": "accepted"
+      }
+     ],
+     "size": "klein",
+     "duration": 30,
+     "outcome": "done"
+    },
+    {
+     "no": 5,
+     "step": "moderation",
+     "title": "Moderation",
+     "skill": "moderation",
+     "kind": "vorort",
+     "due": "2026-05-08T09:00",
+     "until": "2026-05-08T16:00",
+     "person": "lena",
+     "responses": [
+      {
+       "person": "lena",
+       "response": "accepted"
+      }
+     ],
+     "size": "gross",
+     "outcome": "done"
+    },
+    {
+     "no": 6,
+     "step": "aufraeumen",
+     "title": "Raum aufräumen und abschließen",
+     "skill": "abbau",
+     "kind": "vorort",
+     "due": "2026-05-08T16:00",
+     "until": "2026-05-08T16:45",
+     "person": "ben",
+     "responses": [
+      {
+       "person": "ben",
+       "response": "accepted"
+      }
+     ],
+     "needs_key": true,
+     "duration": 45,
+     "outcome": "done"
+    }
+   ],
+   "created": "2026-04-20",
+   "committed_by": "lena",
+   "debrief": {
+    "date": "2026-05-09",
+    "actual_guests": 20,
+    "added_steps": [
+     "Parkplatz-Schild aufstellen"
+    ],
+    "missing_items": [],
+    "notes": "Aufbau dauerte fast anderthalb Stunden, ein Beamer-Kabel fehlte."
+   }
+  },
+  {
+   "id": "e05",
+   "type": "fest",
+   "title": "Sommerfest",
+   "date": "2026-06-27",
+   "start": "15:00",
+   "end": "22:00",
+   "registrations": null,
+   "status": "done",
+   "template": "fest",
+   "template_version": 4,
+   "room": "garten",
+   "materials": [
+    "pavillon",
+    "mikro"
+   ],
+   "tasks": [
+    {
+     "no": 1,
+     "step": "genehmigung",
+     "title": "Ort reservieren",
+     "skill": null,
+     "kind": "sofort",
+     "due": "2026-06-05",
+     "person": null,
+     "responses": [],
+     "resource": "garten",
+     "outcome": "done"
+    },
+    {
+     "no": 2,
+     "step": "catering",
+     "title": "Catering bestellen",
+     "skill": "catering",
+     "kind": "frist",
+     "due": "2026-06-20",
+     "person": "sara",
+     "responses": [
+      {
+       "person": "sara",
+       "response": "accepted",
+       "volunteered": true
+      }
+     ],
+     "size": "klein",
+     "outcome": "done"
+    },
+    {
+     "no": 3,
+     "step": "aufbau",
+     "title": "Aufbau (Pavillons, Tische)",
+     "skill": "aufbau",
+     "kind": "vorort",
+     "due": "2026-06-27T13:00",
+     "until": "2026-06-27T15:00",
+     "person": "ali",
+     "responses": [
+      {
+       "person": "ali",
+       "response": "accepted"
+      }
+     ],
+     "resource": "pavillon",
+     "duration": 120,
+     "outcome": "done"
+    },
+    {
+     "no": 4,
+     "step": "deko",
+     "title": "Dekoration",
+     "skill": "deko",
+     "kind": "vorort",
+     "due": "2026-06-27T13:30",
+     "until": "2026-06-27T14:30",
+     "person": "mia",
+     "responses": [
+      {
+       "person": "mia",
+       "response": "accepted"
+      }
+     ],
+     "size": "klein",
+     "duration": 60,
+     "outcome": "done"
+    },
+    {
+     "no": 5,
+     "step": "technik",
+     "title": "Musik und Mikrofon",
+     "skill": "technik",
+     "kind": "vorort",
+     "due": "2026-06-27T14:00",
+     "until": "2026-06-27T15:00",
+     "person": "jonas",
+     "responses": [
+      {
+       "person": "jonas",
+       "response": "accepted"
+      }
+     ],
+     "resource": "mikro",
+     "duration": 60,
+     "outcome": "done"
+    },
+    {
+     "no": 6,
+     "step": "kasse",
+     "title": "Kasse",
+     "skill": "kasse",
+     "kind": "vorort",
+     "due": "2026-06-27T15:00",
+     "until": "2026-06-27T22:00",
+     "person": "tom",
+     "responses": [
+      {
+       "person": "tom",
+       "response": "accepted"
+      }
+     ],
+     "size": "gross",
+     "outcome": "done"
+    },
+    {
+     "no": 7,
+     "step": "abbau",
+     "title": "Abbau und abschließen",
+     "skill": "abbau",
+     "kind": "vorort",
+     "due": "2026-06-27T22:00",
+     "until": "2026-06-27T23:30",
+     "person": "ben",
+     "responses": [
+      {
+       "person": "ali",
+       "response": "declined"
+      },
+      {
+       "person": "ben",
+       "response": "accepted"
+      }
+     ],
+     "needs_key": true,
+     "duration": 90,
+     "outcome": "done"
+    }
+   ],
+   "created": "2026-06-05",
+   "committed_by": "lena",
+   "debrief": {
+    "date": "2026-06-28",
+    "actual_guests": 180,
+    "added_steps": [],
+    "missing_items": [],
+    "notes": ""
+   }
+  },
+  {
+   "id": "e06",
+   "type": "infoabend",
+   "title": "Infoabend Sommer",
+   "date": "2026-07-03",
+   "start": "19:00",
+   "end": "21:00",
+   "registrations": 22,
+   "status": "done",
+   "template": "infoabend",
+   "template_version": 2,
+   "room": "raum-2-14",
+   "materials": [
+    "beamer-1"
+   ],
+   "tasks": [
+    {
+     "no": 1,
+     "step": "raum",
+     "title": "Raum buchen",
+     "skill": null,
+     "kind": "sofort",
+     "due": "2026-06-18",
+     "person": null,
+     "responses": [],
+     "resource": "raum-2-14",
+     "outcome": "done"
+    },
+    {
+     "no": 2,
+     "step": "einladung",
+     "title": "Einladung verschicken",
+     "skill": "organisation",
+     "kind": "frist",
+     "due": "2026-06-19",
+     "person": "lena",
+     "responses": [
+      {
+       "person": "lena",
+       "response": "accepted"
+      }
+     ],
+     "size": "klein",
+     "outcome": "done"
+    },
+    {
+     "no": 3,
+     "step": "aufbau",
+     "title": "Technik aufbauen",
+     "skill": "technik",
+     "kind": "vorort",
+     "due": "2026-07-03T18:30",
+     "until": "2026-07-03T19:00",
+     "person": "jonas",
+     "responses": [
+      {
+       "person": "ali",
+       "response": "declined"
+      },
+      {
+       "person": "jonas",
+       "response": "accepted"
+      }
+     ],
+     "resource": "beamer-1",
+     "duration": 30,
+     "outcome": "done"
+    },
+    {
+     "no": 4,
+     "step": "getraenke",
+     "title": "Getränke bereitstellen",
+     "skill": "catering",
+     "kind": "vorort",
+     "due": "2026-07-03T18:30",
+     "until": "2026-07-03T19:00",
+     "person": "eva",
+     "responses": [
+      {
+       "person": "sara",
+       "response": "declined"
+      },
+      {
+       "person": "eva",
+       "response": "accepted"
+      }
+     ],
+     "size": "klein",
+     "duration": 30,
+     "outcome": "done"
+    },
+    {
+     "no": 5,
+     "step": "moderation",
+     "title": "Vortrag und Moderation",
+     "skill": "moderation",
+     "kind": "vorort",
+     "due": "2026-07-03T19:00",
+     "until": "2026-07-03T21:00",
+     "person": "lena",
+     "responses": [
+      {
+       "person": "lena",
+       "response": "accepted"
+      }
+     ],
+     "size": "gross",
+     "outcome": "done"
+    },
+    {
+     "no": 6,
+     "step": "protokoll",
+     "title": "Protokoll und Anmeldeliste",
+     "skill": "protokoll",
+     "kind": "vorort",
+     "due": "2026-07-03T19:00",
+     "until": "2026-07-03T21:00",
+     "person": "mia",
+     "responses": [
+      {
+       "person": "mia",
+       "response": "accepted"
+      }
+     ],
+     "outcome": "done"
+    },
+    {
+     "no": 7,
+     "step": "aufraeumen",
+     "title": "Aufräumen und abschließen",
+     "skill": "abbau",
+     "kind": "vorort",
+     "due": "2026-07-03T21:00",
+     "until": "2026-07-03T21:30",
+     "person": "lena",
+     "responses": [
+      {
+       "person": "lena",
+       "response": "accepted"
+      }
+     ],
+     "needs_key": true,
+     "duration": 30,
+     "outcome": "done"
+    }
+   ],
+   "created": "2026-06-18",
+   "committed_by": "lena",
+   "debrief": {
+    "date": "2026-07-04",
+    "actual_guests": 15,
+    "added_steps": [],
+    "missing_items": [],
+    "notes": "Eine Woche nach dem Sommerfest waren alle müde, zwei Absagen am Vortag."
+   }
+  },
+  {
+   "id": "e07",
+   "type": "fest",
+   "title": "Grillabend",
+   "date": "2026-09-05",
+   "start": "17:00",
+   "end": "22:00",
+   "registrations": null,
+   "status": "done",
+   "template": "fest",
+   "template_version": 4,
+   "room": "garten",
+   "materials": [
+    "pavillon",
+    "mikro"
+   ],
+   "tasks": [
+    {
+     "no": 1,
+     "step": "genehmigung",
+     "title": "Ort reservieren",
+     "skill": null,
+     "kind": "sofort",
+     "due": "2026-08-20",
+     "person": null,
+     "responses": [],
+     "resource": "garten",
+     "outcome": "done"
+    },
+    {
+     "no": 2,
+     "step": "catering",
+     "title": "Catering bestellen",
+     "skill": "catering",
+     "kind": "frist",
+     "due": "2026-08-29",
+     "person": "sara",
+     "responses": [
+      {
+       "person": "sara",
+       "response": "accepted",
+       "volunteered": true
+      }
+     ],
+     "size": "klein",
+     "outcome": "done"
+    },
+    {
+     "no": 3,
+     "step": "aufbau",
+     "title": "Aufbau (Pavillons, Tische)",
+     "skill": "aufbau",
+     "kind": "vorort",
+     "due": "2026-09-05T15:00",
+     "until": "2026-09-05T17:00",
+     "person": "ben",
+     "responses": [
+      {
+       "person": "ben",
+       "response": "accepted"
+      }
+     ],
+     "resource": "pavillon",
+     "duration": 120,
+     "outcome": "done"
+    },
+    {
+     "no": 4,
+     "step": "technik",
+     "title": "Musik und Mikrofon",
+     "skill": "technik",
+     "kind": "vorort",
+     "due": "2026-09-05T16:00",
+     "until": "2026-09-05T17:00",
+     "person": "jonas",
+     "responses": [
+      {
+       "person": "jonas",
+       "response": "accepted"
+      }
+     ],
+     "resource": "mikro",
+     "duration": 60,
+     "outcome": "done"
+    },
+    {
+     "no": 5,
+     "step": "kasse",
+     "title": "Kasse",
+     "skill": "kasse",
+     "kind": "vorort",
+     "due": "2026-09-05T17:00",
+     "until": "2026-09-05T22:00",
+     "person": "tom",
+     "responses": [
+      {
+       "person": "tom",
+       "response": "accepted"
+      }
+     ],
+     "size": "gross",
+     "outcome": "done"
+    },
+    {
+     "no": 6,
+     "step": "abbau",
+     "title": "Abbau und abschließen",
+     "skill": "abbau",
+     "kind": "vorort",
+     "due": "2026-09-05T22:00",
+     "until": "2026-09-05T23:30",
+     "person": "sara",
+     "responses": [
+      {
+       "person": "ali",
+       "response": "declined"
+      },
+      {
+       "person": "sara",
+       "response": "accepted"
+      }
+     ],
+     "needs_key": true,
+     "duration": 90,
+     "outcome": "done"
+    }
+   ],
+   "created": "2026-08-20",
+   "committed_by": "lena",
+   "debrief": {
+    "date": "2026-09-06",
+    "actual_guests": 60,
+    "added_steps": [],
+    "missing_items": [],
+    "notes": ""
+   }
+  },
+  {
+   "id": "e08",
+   "type": "workshop",
+   "title": "Workshop Fördermittel",
+   "date": "2026-09-18",
+   "start": "09:00",
+   "end": "16:00",
+   "registrations": 30,
+   "status": "done",
+   "template": "workshop",
+   "template_version": 3,
+   "room": "raum-2-14",
+   "materials": [
+    "beamer-1"
+   ],
+   "tasks": [
+    {
+     "no": 1,
+     "step": "raum",
+     "title": "Raum buchen",
+     "skill": null,
+     "kind": "sofort",
+     "due": "2026-09-01",
+     "person": null,
+     "responses": [],
+     "resource": "raum-2-14",
+     "outcome": "done"
+    },
+    {
+     "no": 2,
+     "step": "catering",
+     "title": "Catering bestellen",
+     "skill": "catering",
+     "kind": "frist",
+     "due": "2026-09-13",
+     "person": "sara",
+     "responses": [
+      {
+       "person": "sara",
+       "response": "accepted"
+      }
+     ],
+     "size": "klein",
+     "outcome": "late",
+     "late_by_days": 2
+    },
+    {
+     "no": 3,
+     "step": "aufbau",
+     "title": "Technik aufbauen",
+     "skill": "technik",
+     "kind": "vorort",
+     "due": "2026-09-18T08:00",
+     "until": "2026-09-18T09:00",
+     "person": "ali",
+     "responses": [
+      {
+       "person": "ali",
+       "response": "accepted"
+      }
+     ],
+     "resource": "beamer-1",
+     "duration": 60,
+     "outcome": "done",
+     "duration_actual": 60
+    },
+    {
+     "no": 4,
+     "step": "empfang",
+     "title": "Gäste empfangen",
+     "skill": "empfang",
+     "kind": "vorort",
+     "due": "2026-09-18T08:45",
+     "until": "2026-09-18T09:15",
+     "person": "tom",
+     "responses": [
+      {
+       "person": "tom",
+       "response": "accepted"
+      }
+     ],
+     "size": "klein",
+     "duration": 30,
+     "outcome": "done"
+    },
+    {
+     "no": 5,
+     "step": "moderation",
+     "title": "Moderation",
+     "skill": "moderation",
+     "kind": "vorort",
+     "due": "2026-09-18T09:00",
+     "until": "2026-09-18T16:00",
+     "person": "lena",
+     "responses": [
+      {
+       "person": "lena",
+       "response": "accepted"
+      }
+     ],
+     "size": "gross",
+     "outcome": "done"
+    },
+    {
+     "no": 6,
+     "step": "aufraeumen",
+     "title": "Raum aufräumen und abschließen",
+     "skill": "abbau",
+     "kind": "vorort",
+     "due": "2026-09-18T16:00",
+     "until": "2026-09-18T16:45",
+     "person": "ben",
+     "responses": [
+      {
+       "person": "ben",
+       "response": "accepted"
+      }
+     ],
+     "needs_key": true,
+     "duration": 45,
+     "outcome": "done"
+    }
+   ],
+   "created": "2026-09-01",
+   "committed_by": "lena",
+   "debrief": {
+    "date": "2026-09-19",
+    "actual_guests": 22,
+    "added_steps": [
+     "Parkplatz-Schild aufstellen"
+    ],
+    "missing_items": [
+     "Protokoll"
+    ],
+    "notes": "Es gab kein Protokoll, die Ergebnisse mussten nachträglich gesammelt werden. Catering wieder zu spät."
+   }
+  },
+  {
+   "id": "e09",
+   "type": "infoabend",
+   "title": "Infoabend Ehrenamt im Herbst",
+   "date": "2026-10-23",
+   "start": "19:00",
+   "end": "21:00",
+   "registrations": 18,
+   "status": "planned",
+   "template": "infoabend",
+   "template_version": 2,
+   "room": "raum-2-14",
+   "materials": [
+    "beamer-1"
+   ],
+   "tasks": [
+    {
+     "no": 1,
+     "step": "raum",
+     "title": "Raum buchen",
+     "skill": null,
+     "kind": "sofort",
+     "due": "2026-10-02",
+     "person": null,
+     "responses": [],
+     "resource": "raum-2-14"
+    },
+    {
+     "no": 2,
+     "step": "einladung",
+     "title": "Einladung verschicken",
+     "skill": "organisation",
+     "kind": "frist",
+     "due": "2026-10-09",
+     "person": "lena",
+     "responses": [
+      {
+       "person": "lena",
+       "response": "accepted"
+      }
+     ],
+     "size": "klein",
+     "outcome": "done"
+    },
+    {
+     "no": 3,
+     "step": "aufbau",
+     "title": "Technik aufbauen",
+     "skill": "technik",
+     "kind": "vorort",
+     "due": "2026-10-23T18:30",
+     "until": "2026-10-23T19:00",
+     "person": "ali",
+     "responses": [
+      {
+       "person": "ali",
+       "response": "accepted"
+      }
+     ],
+     "resource": "beamer-1",
+     "duration": 30
+    },
+    {
+     "no": 4,
+     "step": "getraenke",
+     "title": "Getränke bereitstellen",
+     "skill": "catering",
+     "kind": "vorort",
+     "due": "2026-10-23T18:30",
+     "until": "2026-10-23T19:00",
+     "person": "sara",
+     "responses": [
+      {
+       "person": "sara",
+       "response": "accepted"
+      }
+     ],
+     "size": "klein",
+     "duration": 30
+    },
+    {
+     "no": 5,
+     "step": "moderation",
+     "title": "Vortrag und Moderation",
+     "skill": "moderation",
+     "kind": "vorort",
+     "due": "2026-10-23T19:00",
+     "until": "2026-10-23T21:00",
+     "person": "lena",
+     "responses": [
+      {
+       "person": "lena",
+       "response": "accepted"
+      }
+     ],
+     "size": "gross"
+    },
+    {
+     "no": 6,
+     "step": "protokoll",
+     "title": "Protokoll und Anmeldeliste",
+     "skill": "protokoll",
+     "kind": "vorort",
+     "due": "2026-10-23T19:00",
+     "until": "2026-10-23T21:00",
+     "person": "mia",
+     "responses": [
+      {
+       "person": "mia",
+       "response": "accepted"
+      }
+     ]
+    },
+    {
+     "no": 7,
+     "step": "aufraeumen",
+     "title": "Aufräumen und abschließen",
+     "skill": "abbau",
+     "kind": "vorort",
+     "due": "2026-10-23T21:00",
+     "until": "2026-10-23T21:30",
+     "person": "ben",
+     "responses": [
+      {
+       "person": "ben",
+       "response": "accepted"
+      }
+     ],
+     "needs_key": true,
+     "duration": 30
+    }
+   ],
+   "created": "2026-10-02",
+   "committed_by": "lena",
+   "debrief": null
+  },
+  {
+   "id": "e10",
+   "type": "fest",
+   "title": "Herbstfest",
+   "date": "2026-10-31",
+   "start": "15:00",
+   "end": "22:00",
+   "registrations": null,
+   "status": "planned",
+   "template": "fest",
+   "template_version": 4,
+   "room": "garten",
+   "materials": [
+    "pavillon",
+    "mikro"
+   ],
+   "tasks": [
+    {
+     "no": 1,
+     "step": "genehmigung",
+     "title": "Ort reservieren",
+     "skill": null,
+     "kind": "sofort",
+     "due": "2026-10-05",
+     "person": null,
+     "responses": [],
+     "resource": "garten"
+    },
+    {
+     "no": 2,
+     "step": "catering",
+     "title": "Catering bestellen",
+     "skill": "catering",
+     "kind": "frist",
+     "due": "2026-10-24",
+     "person": "sara",
+     "responses": [
+      {
+       "person": "sara",
+       "response": "accepted"
+      }
+     ],
+     "size": "klein"
+    },
+    {
+     "no": 3,
+     "step": "aufbau",
+     "title": "Aufbau (Pavillons, Tische)",
+     "skill": "aufbau",
+     "kind": "vorort",
+     "due": "2026-10-31T13:00",
+     "until": "2026-10-31T15:00",
+     "person": "ali",
+     "responses": [
+      {
+       "person": "ali",
+       "response": "accepted"
+      }
+     ],
+     "resource": "pavillon",
+     "duration": 120
+    },
+    {
+     "no": 4,
+     "step": "deko",
+     "title": "Dekoration",
+     "skill": "deko",
+     "kind": "vorort",
+     "due": "2026-10-31T13:30",
+     "until": "2026-10-31T14:30",
+     "person": "mia",
+     "responses": [
+      {
+       "person": "mia",
+       "response": "accepted"
+      }
+     ],
+     "size": "klein",
+     "duration": 60
+    },
+    {
+     "no": 5,
+     "step": "technik",
+     "title": "Musik und Mikrofon",
+     "skill": "technik",
+     "kind": "vorort",
+     "due": "2026-10-31T14:00",
+     "until": "2026-10-31T15:00",
+     "person": "jonas",
+     "responses": [
+      {
+       "person": "jonas",
+       "response": "accepted"
+      }
+     ],
+     "resource": "mikro",
+     "duration": 60
+    },
+    {
+     "no": 6,
+     "step": "kasse",
+     "title": "Kasse",
+     "skill": "kasse",
+     "kind": "vorort",
+     "due": "2026-10-31T15:00",
+     "until": "2026-10-31T22:00",
+     "person": "lena",
+     "responses": [
+      {
+       "person": "lena",
+       "response": "accepted"
+      }
+     ],
+     "size": "gross"
+    },
+    {
+     "no": 7,
+     "step": "abbau",
+     "title": "Abbau und abschließen",
+     "skill": "abbau",
+     "kind": "vorort",
+     "due": "2026-10-31T22:00",
+     "until": "2026-10-31T23:30",
+     "person": "sara",
+     "responses": [
+      {
+       "person": "sara",
+       "response": "pending"
+      }
+     ],
+     "needs_key": true,
+     "duration": 90
+    }
+   ],
+   "created": "2026-10-05",
+   "committed_by": "lena",
+   "debrief": null
+  },
+  {
+   "id": "e11",
+   "type": "infoabend",
+   "title": "Infoabend Fördermittel",
+   "date": "2026-11-06",
+   "start": "19:00",
+   "end": "21:00",
+   "registrations": 12,
+   "status": "planned",
+   "template": "infoabend",
+   "template_version": 2,
+   "room": "raum-1-03",
+   "materials": [
+    "beamer-1"
+   ],
+   "tasks": [
+    {
+     "no": 1,
+     "step": "raum",
+     "title": "Raum buchen",
+     "skill": null,
+     "kind": "sofort",
+     "due": "2026-10-12",
+     "person": null,
+     "responses": [],
+     "resource": "raum-1-03"
+    },
+    {
+     "no": 2,
+     "step": "einladung",
+     "title": "Einladung verschicken",
+     "skill": "organisation",
+     "kind": "frist",
+     "due": "2026-10-23",
+     "person": "lena",
+     "responses": [
+      {
+       "person": "lena",
+       "response": "accepted"
+      }
+     ],
+     "size": "klein"
+    },
+    {
+     "no": 3,
+     "step": "aufbau",
+     "title": "Technik aufbauen",
+     "skill": "technik",
+     "kind": "vorort",
+     "due": "2026-11-06T18:30",
+     "until": "2026-11-06T19:00",
+     "person": "ben",
+     "responses": [
+      {
+       "person": "ben",
+       "response": "accepted"
+      }
+     ],
+     "resource": "beamer-1",
+     "duration": 30
+    },
+    {
+     "no": 4,
+     "step": "getraenke",
+     "title": "Getränke bereitstellen",
+     "skill": "catering",
+     "kind": "vorort",
+     "due": "2026-11-06T18:30",
+     "until": "2026-11-06T19:00",
+     "person": null,
+     "responses": [],
+     "size": "klein",
+     "duration": 30
+    },
+    {
+     "no": 5,
+     "step": "moderation",
+     "title": "Vortrag und Moderation",
+     "skill": "moderation",
+     "kind": "vorort",
+     "due": "2026-11-06T19:00",
+     "until": "2026-11-06T21:00",
+     "person": "lena",
+     "responses": [
+      {
+       "person": "lena",
+       "response": "accepted"
+      }
+     ],
+     "size": "gross"
+    },
+    {
+     "no": 6,
+     "step": "protokoll",
+     "title": "Protokoll und Anmeldeliste",
+     "skill": "protokoll",
+     "kind": "vorort",
+     "due": "2026-11-06T19:00",
+     "until": "2026-11-06T21:00",
+     "person": "mia",
+     "responses": [
+      {
+       "person": "mia",
+       "response": "accepted"
+      }
+     ]
+    },
+    {
+     "no": 7,
+     "step": "aufraeumen",
+     "title": "Aufräumen und abschließen",
+     "skill": "abbau",
+     "kind": "vorort",
+     "due": "2026-11-06T21:00",
+     "until": "2026-11-06T21:30",
+     "person": "ben",
+     "responses": [
+      {
+       "person": "ben",
+       "response": "accepted"
+      }
+     ],
+     "needs_key": true,
+     "duration": 30
+    }
+   ],
+   "created": "2026-10-12",
+   "committed_by": "lena",
+   "debrief": null
+  }
+ ]
+}

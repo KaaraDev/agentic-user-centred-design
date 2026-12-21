@@ -1,0 +1,15 @@
+{
+ "rooms": [
+  {"id": "raum-1-03", "name": "Raum 1.03", "capacity": 12},
+  {"id": "raum-2-14", "name": "Raum 2.14", "capacity": 25},
+  {"id": "saal", "name": "Saal", "capacity": 60},
+  {"id": "garten", "name": "Garten", "capacity": 150, "outdoor": true}
+ ],
+ "materials": [
+  {"id": "beamer-1", "name": "Beamer 1", "type": "beamer"},
+  {"id": "beamer-2", "name": "Beamer 2", "type": "beamer"},
+  {"id": "mikro", "name": "Mikrofonanlage", "type": "mikrofon"},
+  {"id": "pavillon", "name": "Pavillons (4 Stück)", "type": "pavillon"},
+  {"id": "kassenbox", "name": "Kassenbox", "type": "kasse"}
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "people": [
+  {"id": "lena", "name": "Lena", "role": "organisatorin", "skills": ["moderation", "organisation", "empfang", "kasse"], "key": true,
+   "note": "Organisiert die Events neben ihrem Job"},
+  {"id": "ali", "name": "Ali", "role": "helfer", "skills": ["technik", "aufbau", "abbau"], "key": false},
+  {"id": "sara", "name": "Sara", "role": "helfer", "skills": ["catering", "empfang", "abbau"], "key": true},
+  {"id": "jonas", "name": "Jonas", "role": "helfer", "skills": ["technik", "aufbau"], "key": false},
+  {"id": "mia", "name": "Mia", "role": "helfer", "skills": ["protokoll", "empfang", "deko"], "key": false},
+  {"id": "tom", "name": "Tom", "role": "helfer", "skills": ["empfang", "aufbau", "kasse"], "key": false},
+  {"id": "ben", "name": "Ben", "role": "helfer", "skills": ["abbau", "aufbau", "technik"], "key": true},
+  {"id": "eva", "name": "Eva", "role": "helfer", "skills": ["protokoll", "catering", "kasse"], "key": false,
+   "unavailable": [{"from": "2026-11-02", "to": "2026-11-08", "note": "Urlaub"}]}
+ ]
+}

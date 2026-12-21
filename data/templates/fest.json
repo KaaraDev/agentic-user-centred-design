@@ -1,0 +1,25 @@
+{
+ "type": "fest",
+ "name": "Fest (Sommerfest, Herbstfest, Grillabend)",
+ "version": 4,
+ "default_start": "15:00",
+ "default_end": "22:00",
+ "default_guests": 100,
+ "needs_room": true,
+ "default_room": "garten",
+ "steps": [
+  {"id": "genehmigung", "title": "Ort reservieren", "due": "sofort", "skill": null, "resource": "room"},
+  {"id": "catering", "title": "Catering bestellen", "due": "-7d", "skill": "catering", "size": "klein"},
+  {"id": "aufbau", "title": "Aufbau (Pavillons, Tische)", "due": "start-120m", "duration": 120, "skill": "aufbau", "resource": "pavillon", "depends_on": ["genehmigung"]},
+  {"id": "deko", "title": "Dekoration", "due": "start-90m", "duration": 60, "skill": "deko", "size": "klein", "depends_on": ["aufbau"]},
+  {"id": "technik", "title": "Musik und Mikrofon", "due": "start-60m", "duration": 60, "skill": "technik", "resource": "mikrofon", "depends_on": ["aufbau"]},
+  {"id": "kasse", "title": "Kasse", "due": "start", "duration": "event", "skill": "kasse", "size": "gross"},
+  {"id": "abbau", "title": "Abbau und abschließen", "due": "end", "duration": 90, "skill": "abbau", "needs_key": true}
+ ],
+ "changelog": [
+  {"version": 1, "date": "2025-06-01", "note": "Erste Vorlage"},
+  {"version": 2, "date": "2025-08-20", "note": "Kasse als eigener Schritt"},
+  {"version": 3, "date": "2026-02-10", "note": "Abschließen nur durch Schlüsselträger"},
+  {"version": 4, "date": "2026-04-30", "note": "Catering 7 Tage vorher"}
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "max_tasks_per_person": 2,
+ "lock_up_requires_key": true,
+ "quiet_hours": {"from": "22:00", "to": "07:00"},
+ "radar": {
+  "window_days": 7,
+  "overload_max_tasks": 1,
+  "overload_no_large_tasks": true
+ },
+ "learning": {
+  "correction_threshold": 3,
+  "repeat_threshold": 2,
+  "decline_threshold": 3,
+  "volunteer_threshold": 2,
+  "duration_tolerance_min": 15,
+  "decay_months": 6,
+  "reask_after_more_evidence": 2
+ },
+ "reminders": {
+  "days_before_deadline": 2,
+  "debrief_after_days": 1
+ },
+ "autonomy": {
+  "commit_plan": "fragen",
+  "save_template": "fragen",
+  "record_debrief": "fragen",
+  "adopt_learning": "fragen"
+ }
+}

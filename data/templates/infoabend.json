@@ -1,0 +1,22 @@
+{
+ "type": "infoabend",
+ "name": "Infoabend",
+ "version": 2,
+ "default_start": "19:00",
+ "default_end": "21:00",
+ "default_guests": 15,
+ "needs_room": true,
+ "steps": [
+  {"id": "raum", "title": "Raum buchen", "due": "sofort", "skill": null, "resource": "room"},
+  {"id": "einladung", "title": "Einladung verschicken", "due": "-14d", "skill": "organisation", "size": "klein"},
+  {"id": "aufbau", "title": "Technik aufbauen", "due": "start-30m", "duration": 30, "skill": "technik", "resource": "beamer", "depends_on": ["raum"]},
+  {"id": "getraenke", "title": "Getränke bereitstellen", "due": "start-30m", "duration": 30, "skill": "catering", "size": "klein"},
+  {"id": "moderation", "title": "Vortrag und Moderation", "due": "start", "duration": "event", "skill": "moderation", "size": "gross"},
+  {"id": "protokoll", "title": "Protokoll und Anmeldeliste", "due": "start", "duration": "event", "skill": "protokoll"},
+  {"id": "aufraeumen", "title": "Aufräumen und abschließen", "due": "end", "duration": 30, "skill": "abbau", "needs_key": true, "depends_on": ["raum"]}
+ ],
+ "changelog": [
+  {"version": 1, "date": "2025-10-01", "note": "Erste Vorlage"},
+  {"version": 2, "date": "2026-03-20", "note": "Protokoll und Anmeldeliste ergänzt"}
+ ]
+}

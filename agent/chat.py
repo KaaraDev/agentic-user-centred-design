@@ -64,7 +64,7 @@ class Engine:
                  client_factory=None, bot_name: str = '', origin: str = 'telegram'):
         self.config = config
         self.store = store or Store()
-        self.clock = clock or Clock(config.timezone, config.now)
+        self.clock = clock or self._clock(config, self.store)
         self.acts = Actions(self.store, self.clock)
         self.trigger = Trigger(self.store, self.clock, self.acts)
         self.client_factory = client_factory   # (tool schemas, run log) -> client; None: from the config
@@ -297,6 +297,17 @@ class Engine:
                 msgs.append(self._card(p))
         return msgs
 
+    @staticmethod
+    def _clock(config: Config, store: Store) -> Clock:
+        """The demo time goes on across restarts: NOW only sets it on the first start."""
+        clock = Clock(config.timezone, config.now)
+        saved = store.clock_offset()
+        if saved is not None:
+            clock.restore(saved)
+        elif clock.is_shifted:
+            store.set_clock_offset(clock.offset.total_seconds())
+        return clock
+
     def _time(self, user: User, arg: str) -> list[Msg]:
         if arg:
             if not user.admin:
@@ -306,6 +317,7 @@ class Engine:
             except ValueError:
                 return [Msg('Format: <code>/zeit 2026-11-07T10:00</code> oder <code>/zeit 7.11.2026 10:00</code>')]
             self.clock.set(moment)
+            self.store.set_clock_offset(self.clock.offset.total_seconds())
             audit('clock', user.staff, now=moment.isoformat(timespec='minutes'))
         shifted = ' (Demo-Uhr, läuft ab hier weiter)' if self.clock.is_shifted else ' (echte Zeit)'
         now = self.clock.now()
@@ -622,6 +634,7 @@ class Engine:
         self.acts.reset(user.staff)
         if self.config.now:  # the demo starts again at NOW
             self.clock.set(parse_moment(self.config.now, self.acts.today()))
+        self.store.set_clock_offset(self.clock.offset.total_seconds())
         with self._lock:
             self._histories.clear()
             self._cards.clear()

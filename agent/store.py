@@ -158,6 +158,16 @@ class Store:
             settings.setdefault('autonomy', {})[action] = level
             self._save_var('settings.json', settings)
 
+    def clock_offset(self) -> float | None:
+        """Seconds the demo clock runs ahead of (or behind) real time, kept across restarts."""
+        return self._var('settings.json').get('clock_offset_s')
+
+    def set_clock_offset(self, seconds: float) -> None:
+        with self.lock:
+            settings = self._var('settings.json')
+            settings['clock_offset_s'] = round(seconds)
+            self._save_var('settings.json', settings)
+
     # ------------------------------------------------------------------ templates
 
     def _template_files(self):

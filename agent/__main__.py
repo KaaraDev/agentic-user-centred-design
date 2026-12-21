@@ -56,8 +56,10 @@ def check(config) -> int:
     from .store import Store
     store = Store()
     clock = Clock(config.timezone, config.now)
+    if store.clock_offset() is not None:
+        clock.restore(store.clock_offset())
     ok = True
-    print(f"Agent-Zeit:     {clock.now():%d.%m.%Y %H:%M}" + (' (Demo-Uhr aus NOW)' if clock.is_shifted else ''))
+    print(f"Agent-Zeit:     {clock.now():%d.%m.%Y %H:%M}" + (' (Demo-Uhr)' if clock.is_shifted else ''))
     print(f"Sprachmodell:   {config.model or '–'} @ {config.base_url or '–'}"
           + ('' if config.has_model else '  ⚠ nicht vollständig: nur Befehle und Buttons'))
     print(f"Telegram:       {'Token gesetzt' if config.telegram_token else '⚠ kein TELEGRAM_BOT_TOKEN'}")

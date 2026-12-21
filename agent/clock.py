@@ -2,7 +2,9 @@
 
 All dates and times are stored as local, naive ISO strings (one organisation, one time zone).
 NOW=2026-10-20T09:00 starts the clock at that moment; from there it runs on in real time, so the
-reminder job and the quiet hours behave as they would on that day.
+reminder job and the quiet hours behave as they would on that day. The offset is saved in
+var/settings.json, so a restart (e.g. a deployment) continues the demo time instead of starting at NOW
+again; /reset starts it at NOW again.
 """
 import re
 from datetime import date, datetime, time, timedelta
@@ -47,6 +49,10 @@ class Clock:
     def set(self, moment: datetime) -> None:
         """Move the clock to `moment` (demo: /zeit); from there it runs on in real time."""
         self.offset = moment.replace(tzinfo=None, microsecond=0) - self._real_now()
+
+    def restore(self, seconds: float) -> None:
+        """Continue a demo clock saved before a restart (see Store.clock_offset)."""
+        self.offset = timedelta(seconds=seconds)
 
     @property
     def is_shifted(self) -> bool:

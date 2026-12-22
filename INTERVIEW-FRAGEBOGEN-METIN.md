@@ -45,35 +45,43 @@ nicht vor, sie werden aus den Interviews abgeleitet.
 **1. Erzähl mir von einem Event, das du zuletzt organisiert oder begleitet hast. Wie lief das ab?**
 *(Ohne Erfahrung: weiter mit Frage 2)*
 
-Antwort: uni game jam, anmeldung durch die uni räume organisieren und verpflegung, 5-10 leute mitarbeiter
+Antwort:
 
-geburtstagsparty: whatsappgruppe gebildet, alle teilnehmer eingeladen, tasks zugewiesen an helfern, ideen werden besprochen, jeder hat sich freiwillig gemeldet was sie tun wollen
+**Person 1:** uni game jam, anmeldung durch die uni räume organisieren und verpflegung, 5-10 leute mitarbeiter
 
-hockete: Feuerwehr-Fest, man trifft sich in einem Ausschuss und besprichst es im Ausschuss ein Monat davor, wie viele leute man einplant, lebensmittel, welches material, die ganzes helfer werden bestimmt mit ihren jeweiligen tasks
+**Person 2:** geburtstagsparty: whatsappgruppe gebildet, alle teilnehmer eingeladen, tasks zugewiesen an helfern, ideen werden besprochen, jeder hat sich freiwillig gemeldet was sie tun wollen
+
+**Person 3:** hockete: Feuerwehr-Fest, man trifft sich in einem Ausschuss und besprichst es im Ausschuss ein Monat davor, wie viele leute man einplant, lebensmittel, welches material, die ganzes helfer werden bestimmt mit ihren jeweiligen tasks
 
 **2. Wie gehst du vor, wenn du mit der Planung eines Events beginnst?**
 
-Antwort: Terminfindung, dass alle Zeit haben, verfügbarkeit. Was muss alles gemacht werden, wer kann welche aufgabe erledigen. So früh wie möglich alles erledigen
+Antwort:
 
-Die Möglichkeiten diskutieren, das Thema und den Ort identifizieren, dann kommt man zur Zuteilung
+**Person 1:** Terminfindung, dass alle Zeit haben, verfügbarkeit. Was muss alles gemacht werden, wer kann welche aufgabe erledigen. So früh wie möglich alles erledigen
 
-Ausschuss mit mehreren Personen, da wird eingeplant, da wird jeder eingeteilt wer was macht, tasks wie mitglieder listen und die leute dann abfragen wer hat zeit und nach ersatz suchen.
+**Person 2:** Die Möglichkeiten diskutieren, das Thema und den Ort identifizieren, dann kommt man zur Zuteilung
+
+**Person 3:** Ausschuss mit mehreren Personen, da wird eingeplant, da wird jeder eingeteilt wer was macht, tasks wie mitglieder listen und die leute dann abfragen wer hat zeit und nach ersatz suchen.
 
 **3. Wie kommen die Aufgaben zu den einzelnen Personen?**
 
-Antwort: WhatsApp, Discord, Meetings vor Ort
+Antwort:
 
-WhatsApp, jeder meldet sich freiwillig, man kann jemanden bitten, ob er etwas tun möchte. Verschiede Skills der Personen werden zu jeweiligen Aufgaben zugeteilt
+**Person 1:** WhatsApp, Discord, Meetings vor Ort
 
-Zuteilung vollständig im Gremium
+**Person 2:** WhatsApp, jeder meldet sich freiwillig, man kann jemanden bitten, ob er etwas tun möchte. Verschiede Skills der Personen werden zu jeweiligen Aufgaben zugeteilt
+
+**Person 3:** Zuteilung vollständig im Gremium
 
 **4. Wie sieht der Tag des Events für dich aus?**
 
-Antwort: Im idealfall sind alles gemacht, auf unvorhergesehene Probleme achten und identifizieren und lösen
+Antwort:
 
-Die Organisatoren müssen vor Ort sein, die Kommunikation muss erhalten sein, die sorgen dafür dass alles nach dem Plan läuft
+**Person 1:** Im idealfall sind alles gemacht, auf unvorhergesehene Probleme achten und identifizieren und lösen
 
-Mehrere Tage, ein Tag wo aufgebaut wird, ein tag wo das fest ist, ein tag abbau, man legt eine uhrzeit fest wo man sich trifft wird im verein bekannt begeben. Auf und Abbau wird nach Bedarf geregelt. Es gibt verschiedene Schichten für Vormittag und Nachmittag, für die regelung der Auslastung
+**Person 2:** Die Organisatoren müssen vor Ort sein, die Kommunikation muss erhalten sein, die sorgen dafür dass alles nach dem Plan läuft
+
+**Person 3:** Mehrere Tage, ein Tag wo aufgebaut wird, ein tag wo das fest ist, ein tag abbau, man legt eine uhrzeit fest wo man sich trifft wird im verein bekannt begeben. Auf und Abbau wird nach Bedarf geregelt. Es gibt verschiedene Schichten für Vormittag und Nachmittag, für die regelung der Auslastung
 
 **5. Gibt es etwas, das wir nicht gefragt haben, das wir aber wissen sollten?**
 

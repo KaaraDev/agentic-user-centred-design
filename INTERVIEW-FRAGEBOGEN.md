@@ -1,6 +1,6 @@
 # Interview-Fragebogen: Vereinsleitung und Events
 
-*User-Centred Design, Gruppe 2 · Dauer: ca. 30 Minuten*
+*User-Centred Design, Gruppe 2 · Dauer: ca. 20 Minuten*
 
 **Ziel:** Verstehen, wie Vereinsleitungen Events organisieren. Probleme und Bedürfnisse geben wir
 nicht vor, sie werden aus den Interviews abgeleitet.
@@ -21,24 +21,7 @@ nicht vor, sie werden aus den Interviews abgeleitet.
 - [ ] Mit Notizen einverstanden
 - [ ] Mit Tonaufnahme einverstanden (falls geplant)
 
-## 2. Hintergrund (ca. 4 Min.)
-
-**1. Welche Erfahrungen hast du mit Vereinen oder freiwilliger Arbeit?**
-
-Antwort:
-
-**2. Hast du schon Events organisiert oder dabei mitgeholfen? In welcher Rolle?**
-
-Antwort:
-
-**Einordnung (durch Interviewer/in):**
-
-- [ ] Leitet einen Verein oder hat einen geleitet
-- [ ] Hat Events organisiert, ohne Vereinsleitung
-- [ ] Hat bei Events mitgeholfen
-- [ ] Keine Erfahrung, antwortet nur aus der Rolle heraus
-
-## 3. Kontext (ca. 2 Min.)
+## 2. Kontext (ca. 2 Min.)
 
 *Vorlesen oder zum Lesen geben. Vereinsleitungen antworten stattdessen aus ihrem eigenen Verein.*
 
@@ -57,66 +40,26 @@ Antwort:
 > Versetze dich in diese Situation und erzähle aus deiner Sicht, wie du vorgehst. Wenn du Ähnliches
 > schon erlebt hast, erzähle gerne davon.
 
-## 4. Hauptteil (ca. 17 Min.)
+## 3. Fragen (ca. 15 Min.)
 
-### Erfahrung
-
-**!3. Erzähl mir von einem Event, das du zuletzt organisiert oder begleitet hast. Wie lief das ab?**
-*(Ohne Erfahrung: weiter mit Frage 4)*
+**1. Erzähl mir von einem Event, das du zuletzt organisiert oder begleitet hast. Wie lief das ab?**
+*(Ohne Erfahrung: weiter mit Frage 2)*
 
 Antwort:
 
-### Planung
-
-**!4. Wie gehst du vor, wenn du mit der Planung eines Events beginnst?**
+**2. Wie gehst du vor, wenn du mit der Planung eines Events beginnst?**
 
 Antwort:
 
-**5. Was nutzt du dabei, zum Beispiel Hilfsmittel, Unterlagen oder andere Personen?**
+**3. Wie kommen die Aufgaben zu den einzelnen Personen?**
 
 Antwort:
 
-### Aufgaben und Zusammenarbeit
-
-**6. Wie legst du fest, welche Aufgaben anfallen?**
+**4. Wie sieht der Tag des Events für dich aus?**
 
 Antwort:
 
-**!7. Wie kommen die Aufgaben zu den einzelnen Personen?**
-
-Antwort:
-
-**8. Wie läuft die Abstimmung mit den Beteiligten ab?**
-
-Antwort:
-
-### Durchführung und Abschluss
-
-**!9. Wie sieht der Tag des Events für dich aus?**
-
-Antwort:
-
-**10. Was passiert nach dem Event?**
-
-Antwort:
-
-### Persönliche Sicht
-
-**11. Wie erlebst du die Organisation solcher Events insgesamt?**
-
-Antwort:
-
-**12. Wenn du an diesem Ablauf etwas ändern könntest, was wäre das? Oder würdest du alles so lassen?**
-
-Antwort:
-
-## 5. Abschluss (ca. 4 Min.)
-
-**13. Was war dir in unserem Gespräch am wichtigsten?**
-
-Antwort:
-
-**!14. Gibt es etwas, das wir nicht gefragt haben, das wir aber wissen sollten?**
+**5. Gibt es etwas, das wir nicht gefragt haben, das wir aber wissen sollten?**
 
 Antwort:
 
